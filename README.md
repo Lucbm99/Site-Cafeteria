@@ -50,7 +50,7 @@ E, ao clicar no arquivo index.html, o arquivo abrirá no seu navegador, com o si
 
 🚧  Finalizado 🚧
 
-📦 Link da aplicação para acesso: https://lucasbmarchiori.com.br/cafeteria-seattle/ 📦
+📦 Link da aplicação para acesso: https://site-cafeteria-amber.vercel.app/ 📦
 
 
 ## 🛠️ Feito com
